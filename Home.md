@@ -1,6 +1,6 @@
 # Welcome to the NoteSys wiki!
 
-Use links in right menu to get help
+Use the links in right menu to get help
 
 # Vítejte na NoteSys wiki!
 
